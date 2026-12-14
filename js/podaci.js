@@ -86,6 +86,17 @@ const treninzi = [
         trajanje: "60",
         cena: "1100",
         mesta: 10
+    },
+    {
+        id: 9,
+        naziv: "test test test",
+        kategorija: "Borilačke veštine",
+        trener: "Nikola Stanković",
+        dan: "Subota",
+        vreme: "12:00h",
+        trajanje: "60",
+        cena: "1100",
+        mesta: 10
     }
 ];
 
